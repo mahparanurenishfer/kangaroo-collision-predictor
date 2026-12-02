@@ -28,6 +28,9 @@ Revenue from government road-safety funding (primary), insurer co-funding, licen
 
 **Rollout:** 2026 pilot on Victorian hotspots (Sunbury, Gisborne, Wallan, Heathcote) and Dubbo NSW, national rollout 2027 to 2029. Aligned with SDGs 3, 11 and 15.
 
+## Tested with real data
+I later checked this idea against 14 years of Victorian police crash records. The data shows 1,433 kangaroo/wallaby crashes, with 61% in low light, sharp peaks at 6am and 6pm, and 4 of the top 6 hotspot council areas matching the proposed pilot sites. See the analysis: **[vic-kangaroo-crash-analysis](https://github.com/mahparanurenishfer/vic-kangaroo-crash-analysis)**.
+
 ## Files
 - [`slides.pdf`](slides.pdf): full pitch deck
 
